@@ -1,4 +1,5 @@
 # Hi, I'm Carlo James 👋
+first github account (https://github.com/carljames4)
 
 I'm a Computer Science student at Regis Marie College focused on building practical web applications with **JavaScript, React, Node.js, Express, and MySQL**.
 
